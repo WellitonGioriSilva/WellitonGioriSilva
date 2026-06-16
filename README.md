@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Meu nome é Welliton Giori Silva, tenho 19 anos e sou natural de Ji-Paraná/RO. Concluí o Ensino Médio Técnico em Informática pelo Instituto Federal de Rondônia (IFRO) e, atualmente, curso Análise e Desenvolvimento de Sistemas na mesma instituição.
+Meu nome é Welliton Giori Silva, tenho 20 anos e sou natural de Ji-Paraná/RO. Concluí o Ensino Médio Técnico em Informática pelo Instituto Federal de Rondônia (IFRO) e, atualmente, curso Análise e Desenvolvimento de Sistemas na mesma instituição.
 Sou desenvolvedor com experiência em projetos institucionais e no desenvolvimento de sistemas voltados à automação empresarial, sempre buscando aprimorar minhas habilidades técnicas e contribuir para soluções inovadoras e eficientes.
 
 <p align="left">

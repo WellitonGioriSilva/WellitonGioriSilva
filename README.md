@@ -1,161 +1,83 @@
-# 👩🏻‍💻 Welliton Giori Silva
+<div align="center">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExamRudmdiZGN1bXJoNng4NXp4YTQ3Ync5ZXB3ZWZ6cnc5eHV6ejh3NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" alt="Cover" width="100%" style="max-height:200px; object-fit:cover;"/>
+</div>
 
-**`Desenvolvedor FullStack`**
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=4A90E2&center=true&width=600&lines=Olá%2C+eu+sou+o+Welliton!+👋;Full+Stack+Developer;NextJs+%26+NestJS+%26+.NET" alt="Typing SVG" />
+</div>
 
-Meu nome é Welliton Giori Silva, tenho 20 anos e sou natural de Ji-Paraná/RO. Concluí o Ensino Médio Técnico em Informática pelo Instituto Federal de Rondônia (IFRO) e, atualmente, curso Análise e Desenvolvimento de Sistemas na mesma instituição.
-Sou desenvolvedor com experiência em projetos institucionais e no desenvolvimento de sistemas voltados à automação empresarial, sempre buscando aprimorar minhas habilidades técnicas e contribuir para soluções inovadoras e eficientes.
+<div align="center">
 
-<p align="left">
-    <a href="https://www.youtube.com/@wellitongiori?sub_confirmation=1">
-        <img 
-            alt="youtube subscribers" 
-            title="Inscreva-se no meu canal" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCXMMkR3KxvL9K3EFxoOd7rg?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
-        />
-    </a>
-    <a href="https://www.youtube.com/@wellitongiori">
-        <img 
-            alt="youtube views" 
-            title="Vizualizações no YouTube" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCXMMkR3KxvL9K3EFxoOd7rg?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"
-        />
-    </a> 
-    <a href="https://github.com/WellitonGioriSilva?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/WellitonGioriSilva?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/WellitonGioriSilva?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/WellitonGioriSilva?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/welliton-giori-silva-3197a2290)
+[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gioriwelliton47@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WellitonGioriSilva)
+
+</div>
+
+---
+
+## Sobre mim
+
+Desenvolvedor **Full Stack** com experiência na modernização de sistemas legados e no desenvolvimento de
+aplicações web com **Next.js**, **NestJS**, **TypeScript**, **.NET** e **SQL**. Conhecimentos em microsserviços, APIs REST, bancos
+de dados relacionais, Docker, boas práticas de desenvolvimento e entrega contínua.
+
+
+- Cursando **Análise e Desenvolvimento de Sistemas** — IFRO (conclusão: dez/2026)
+- **Desenvolvedor PHP** na AgilSis Tecnologia · *03/2024 – 03/2026*
+- **Desenvolvedor Full Stack (Bolsista)** no PROINFE – IFRO · *03/2026 – atual*
+- Belo Horizonte, Minas Gerais — BR
+- Português (nativo) · Inglês (básico)
+
+---
+
+## Tech Stack
+
+### Linguagens
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,php,cs" />
+</p>
+
+### Frameworks & Libraries
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,react,nextjs" />
+  <br/>
+</p>
+
+### Banco de Dados
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase" />
+</p>
+
+### Ferramentas & DevOps
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,docker,figma,vscode,postman,debian" />
 </p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+## Experiência Profissional
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Laravel" 
-    title="Laravel"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
+| Período | Empresa | Papel |
+|---|---|---|
+| 03/2024 – 03/2026 | **AgilSis Tecnologia** | Desenvolvedor PHP |
+| 03/2026 – atual | **PROINFE – IFRO** | Bolsista Desenvolvedor Full Stack |
 
-<br/>
-<br/>
+---
 
-### 📊 Estatísticas
+## GitHub Stats
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=WellitonGioriSilva&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=WellitonGioriSilva&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WellitonGioriSilva&layout=compact&theme=tokyonight&langs_count=8"/>
+</div>
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=WellitonGioriSilva&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=WellitonGioriSilva&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
+</div>
 
-</p>
+---
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=WellitonGioriSilva&color=4A90E2&style=flat-square&label=Visitantes" alt="Profile views"/>
+</div>

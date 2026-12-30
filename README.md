@@ -14,9 +14,8 @@
 
 ## Sobre mim
 
-Desenvolvedor **Full Stack** com experiência na modernização de sistemas legados e no desenvolvimento de
-aplicações web com **Next.js**, **NestJS**, **TypeScript**, **.NET** e **SQL**. Conhecimentos em microsserviços, APIs REST, bancos
-de dados relacionais, Docker, boas práticas de desenvolvimento e entrega contínua.
+Desenvolvedor Full Stack com mais de dois anos de experiência criando e evoluindo aplicações web em
+equipe, do back-end ao front-end, principalmente com **Node.js**, **TypeScript** e **PostgreSQL**. Em momentos vagos gosto de tirar ideias do papel, e facilitar minha vida com minhas próprias invenções.
 
 
 - Cursando **Análise e Desenvolvimento de Sistemas** — IFRO (conclusão: dez/2026)
@@ -61,19 +60,8 @@ de dados relacionais, Docker, boas práticas de desenvolvimento e entrega contí
 
 ---
 
-## GitHub Stats
+<img src="https://raw.githubusercontent.com/wellitongiorisilva/wellitongiorisilva/output/snake.svg" alt="Snake animation" />
 
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=WellitonGioriSilva&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WellitonGioriSilva&layout=compact&theme=tokyonight&langs_count=8"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=WellitonGioriSilva&theme=tokyonight&hide_border=false" alt="GitHub Streak"/>
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=WellitonGioriSilva&color=4A90E2&style=flat-square&label=Visitantes" alt="Profile views"/>
+<div>
+  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
 </div>

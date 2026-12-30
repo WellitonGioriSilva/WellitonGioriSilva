@@ -60,4 +60,4 @@ equipe, do back-end ao front-end, principalmente com **Node.js**, **TypeScript**
 
 ---
 
-![snake animation]\([https://github.com/wellitongiorisilva/wellitongiorisilva/blob/output/github-contribution-grid-snake2.svg]
+![snake animation](https://github.com/wellitongiorisilva/wellitongiorisilva/blob/output/github-contribution-grid-snake2.svg)

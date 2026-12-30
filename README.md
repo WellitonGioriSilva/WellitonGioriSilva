@@ -59,5 +59,5 @@ equipe, do back-end ao front-end, principalmente com **Node.js**, **TypeScript**
 | 03/2026 – atual | **PROINFE – IFRO** | Bolsista Desenvolvedor Full Stack |
 
 ---
-
+ 
 <img src="https://raw.githubusercontent.com/wellitongiorisilva/wellitongiorisilva/output/snake.svg" alt="Snake animation" />
